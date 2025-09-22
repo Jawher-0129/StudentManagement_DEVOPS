@@ -17,7 +17,10 @@ public class DepartmentController {
     private IDepartmentService departmentService;
 
     @GetMapping("/getAllDepartment")
-    public List<Department> getAllDepartment() { return departmentService.getAllDepartments(); }
+    public List<Department> getAllDepartment() {
+        System.out.println("Hello pipeline");
+        return departmentService.getAllDepartments();
+    }
 
     @GetMapping("/getDepartment/{id}")
     public Department getDepartment(@PathVariable Long id) { return departmentService.getDepartmentById(id); }
